@@ -1,0 +1,81 @@
+/* ==========================================================================
+   FILE CONVERTER STUDIO PRO — Responsive Layout
+   ========================================================================== */
+
+.sidebar-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  z-index: 35;
+}
+
+@media (max-width: 1280px) {
+  .converter-workspace {
+    grid-template-columns: 230px 1fr 300px;
+  }
+}
+
+@media (max-width: 1080px) {
+  .converter-workspace {
+    grid-template-columns: 1fr;
+  }
+  .dashboard-hero-grid,
+  .dashboard-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+  .panel-scroll {
+    max-height: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    transform: translateX(-100%);
+    width: 264px !important;
+    min-width: 264px !important;
+    box-shadow: var(--shadow-lg);
+  }
+
+  .sidebar.mobile-open {
+    transform: translateX(0);
+  }
+
+  .sidebar.mobile-open + .sidebar-overlay {
+    display: block;
+  }
+
+  .topbar {
+    padding: 0 12px;
+  }
+
+  .topbar-subtitle,
+  .mode-pill .mode-text {
+    display: none;
+  }
+
+  .content-viewport {
+    padding: 14px 12px 24px;
+  }
+
+  .shortcut-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .capability-list {
+    grid-template-columns: 1fr;
+  }
+
+  .preview-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row,
+  .form-row-3 {
+    grid-template-columns: 1fr;
+  }
+}

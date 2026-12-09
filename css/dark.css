@@ -1,0 +1,55 @@
+/* ==========================================================================
+   FILE CONVERTER STUDIO PRO — Dark Theme
+   ========================================================================== */
+
+[data-theme="dark"] {
+  --bg-app: #0b1120;
+  --bg-sidebar: #111827;
+  --bg-topbar: rgba(17, 24, 39, 0.88);
+  --bg-card: #151e31;
+  --bg-card-subtle: #11192b;
+  --bg-input: #0f172a;
+  --bg-hover: #1e293b;
+  --bg-active: rgba(59, 130, 246, 0.16);
+  --bg-dropzone: #11192c;
+  --bg-dropzone-hover: rgba(59, 130, 246, 0.12);
+
+  --border-color: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --border-accent: rgba(96, 165, 250, 0.5);
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 18px 46px rgba(0, 0, 0, 0.6);
+}
+
+[data-theme="dark"] .form-select option {
+  background: #0f172a;
+  color: #f1f5f9;
+}
+
+[data-theme="dark"] .tab-btn.active {
+  background: #1e293b;
+  color: #60a5fa;
+}
+
+[data-theme="dark"] .nav-item.active {
+  color: #60a5fa;
+}
+
+[data-theme="dark"] .stat-card {
+  background: linear-gradient(180deg, #172238 0%, #131c2e 100%);
+}
+
+[data-theme="dark"] .preview-stage.checkerboard {
+  background-image:
+    linear-gradient(45deg, rgba(255, 255, 255, 0.06) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.06) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(255, 255, 255, 0.06) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(255, 255, 255, 0.06) 75%);
+}
