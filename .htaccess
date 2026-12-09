@@ -1,0 +1,32 @@
+# ==========================================================================
+# FILE CONVERTER STUDIO PRO — Apache / cPanel Shared Hosting Configuration
+# ==========================================================================
+
+# Proper MIME Types for WebAssembly & Multimedia
+<IfModule mod_mime.c>
+  AddType application/wasm .wasm
+  AddType application/javascript .js .mjs
+  AddType application/manifest+json .webmanifest .json
+  AddType image/webp .webp
+  AddType image/avif .avif
+</IfModule>
+
+# Enable Gzip Compression for faster loading (including .wasm)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml application/wasm
+</IfModule>
+
+# Browser Caching for Static Assets & Local Libraries
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType application/wasm "access plus 30 days"
+  ExpiresByType application/javascript "access plus 14 days"
+  ExpiresByType text/css "access plus 14 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+</IfModule>
+
+# Basic Security Headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "no-referrer"
+</IfModule>

@@ -1,0 +1,35 @@
+FILE CONVERTER STUDIO PRO — THIRD-PARTY OPEN SOURCE LICENSES
+============================================================
+
+Seluruh library berikut dibundel secara lokal dalam folder `libs/`:
+
+1. JSZip (v3.10.1) — MIT / GPLv3 Dual License
+   https://stuk.github.io/jszip/
+
+2. FileSaver.js (v2.0.5) — MIT License
+   https://github.com/eligrey/FileSaver.js
+
+3. jsPDF (v2.5.1) — MIT License
+   https://github.com/parallax/jsPDF
+
+4. Cropper.js (v1.6.2) — MIT License
+   https://github.com/fengyuanchen/cropperjs
+
+5. heic-to (v1.6.7, bundled libheif) & heic2any (v0.0.4) — MIT / LGPL License
+   https://github.com/hoppergee/heic-to
+   https://github.com/alexcorvi/heic2any
+
+6. UTIF.js (v3.1.0) — MIT License
+   https://github.com/photopea/UTIF.js
+
+7. gif.js (v0.2.0) — MIT License
+   https://github.com/jnordberg/gif.js
+
+8. piexifjs (v1.0.6) — MIT License
+   https://github.com/hMatoba/piexifjs
+
+9. lamejs (v1.2.1) — LGPL-3.0 License
+   https://github.com/zhuker/lamejs
+
+10. FFmpeg.wasm (@ffmpeg/ffmpeg v0.12.10 & @ffmpeg/core v0.12.6) — MIT / LGPL-2.1+
+    https://github.com/ffmpegwasm/ffmpeg.wasm
